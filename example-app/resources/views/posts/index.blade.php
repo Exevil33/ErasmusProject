@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <title>Laravel 9 CRUD Tutorial</title>
-
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" >
+
 </head>
 <body>
+
 
 <div class="container mt-2">
 
@@ -56,5 +57,10 @@
   
     {!! $posts->links() !!}
 
+    @once
+    @push('scripts')
+        <script src="resources/js/prova.js"></script>
+    @endpush
+@endonce
 </body>
 </html>

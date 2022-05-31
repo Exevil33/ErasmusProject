@@ -21,6 +21,7 @@
         "tailwindcss": "^3.0.18"
     },
     "dependencies": {
-        "string-width": "^5.1.2"
+        "string-width": "^5.1.2",
+        "swapi-node": "^0.7.0"
     }
 }
