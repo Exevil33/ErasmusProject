@@ -15,7 +15,7 @@ use App\Http\Controllers\PostCRUDController;
 */
 Route::resource('posts', PostCRUDController::class);
 Route::get('/', function () {
-    return view('welcome');
+    return view('main');
 });
 
 Route::get('/dashboard', function () {
