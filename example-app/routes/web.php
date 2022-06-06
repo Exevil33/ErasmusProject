@@ -1,8 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use App\Http\Controllers\PostCRUDController;
-
+use App\Http\Controllers\StarshipsController;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -13,9 +12,28 @@ use App\Http\Controllers\PostCRUDController;
 | contains the "web" middleware group. Now create something great!
 |
 */
-Route::resource('posts', PostCRUDController::class);
+Route::get('/test', function(){
+    \Artisan::call('migrate');
+});
+
+// STARSHIPS ROUTE
+
+Route::get('/starships',  [StarshipsController::class, "index"]);
+
+
+
+
+
+
+
+
+
 Route::get('/', function () {
     return view('main');
+});
+
+Route::get('/companies', function(){
+    return view('companies.index');
 });
 
 Route::get('/dashboard', function () {

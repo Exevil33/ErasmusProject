@@ -21,7 +21,9 @@
         "tailwindcss": "^3.0.18"
     },
     "dependencies": {
+        "mysql": "^2.18.1",
         "string-width": "^5.1.2",
-        "swapi-node": "^0.7.0"
+        "swapi-node": "^0.7.0",
+        "swapi-ts": "^1.0.1"
     }
 }
